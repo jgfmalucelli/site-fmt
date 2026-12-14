@@ -3,48 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FMT Incorporadora</title>
-<meta name="description" content="FMT Incorporadora é o nome fantasia da New Way Participações e Investimentos Ltda.">
+<title>FMT Incorporadora | Loteamentos em Foz do Iguaçu</title>
+<meta name="description" content="FMT Incorporadora é a loteadora que desenvolve e vende lotes em loteamentos em Foz do Iguaçu, Paraná. Nome fantasia de New Way Participações e Investimentos Ltda.">
 <style>
-  :root{--ink:#1c2430;--muted:#5b6574;--line:#dde2e8;--bg:#f6f4ef;--accent:#1f3a5f}
+  :root{--ink:#1c2430;--muted:#5b6574;--line:#dde2e8;--bg:#f6f4ef;--accent:#1f3a5f;--accent2:#2b4d7d;--card:#fff}
   *{box-sizing:border-box}
-  body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
-  header{background:var(--accent);color:#fff;padding:clamp(48px,10vw,96px) 24px}
-  .wrap{max-width:720px;margin:0 auto}
-  h1{margin:0 0 12px;font-size:clamp(2rem,6vw,3rem);letter-spacing:-.02em;line-height:1.1}
-  header p{margin:0;font-size:1.15rem;opacity:.9;max-width:34em}
-  main{padding:40px 24px 24px}
-  h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 16px}
-  dl{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px}
-  .row{display:grid;grid-template-columns:11em 1fr;gap:4px 16px;padding:16px 20px;border-top:1px solid var(--line)}
+  html{scroll-behavior:smooth}
+  body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  nav{background:var(--accent);color:#fff}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+  nav strong{letter-spacing:.02em}
+  nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  nav a{color:#fff;text-decoration:none;font-size:.95rem;opacity:.9}
+  nav a:hover{opacity:1;text-decoration:underline}
+  header.hero{background:var(--accent);color:#fff;padding:clamp(40px,9vw,88px) 0 clamp(48px,9vw,96px)}
+  h1{margin:0 0 16px;font-size:clamp(2rem,6vw,3.2rem);letter-spacing:-.02em;line-height:1.1}
+  .hero p{margin:0 0 28px;font-size:1.2rem;opacity:.92;max-width:36em}
+  .btn{display:inline-block;background:#fff;color:var(--accent);padding:13px 22px;border-radius:8px;text-decoration:none;font-weight:600}
+  .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);margin-left:8px}
+  section{padding:clamp(36px,7vw,64px) 0;border-bottom:1px solid var(--line)}
+  h2{font-size:clamp(1.5rem,4vw,2rem);margin:0 0 8px;letter-spacing:-.01em;color:var(--accent)}
+  .lead{color:var(--muted);margin:0 0 28px;max-width:40em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .card h3{margin:0 0 6px;font-size:1.2rem}
+  .tag{display:inline-block;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:8px}
+  .meta{margin:12px 0 0;padding:0;list-style:none;color:var(--muted);font-size:.95rem}
+  .meta li{padding:6px 0;border-top:1px solid var(--line)}
+  .meta b{color:var(--ink);font-weight:600}
+  ol.steps{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:14px}
+  ol.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 20px 18px 68px;position:relative}
+  ol.steps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:36px;height:36px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700}
+  ol.steps strong{display:block}
+  dl{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px}
+  .row{display:grid;grid-template-columns:11em 1fr;gap:4px 16px;padding:14px 20px;border-top:1px solid var(--line)}
   .row:first-child{border-top:0}
   dt{color:var(--muted)}
   dd{margin:0;overflow-wrap:anywhere}
-  footer{padding:16px 24px 48px;color:var(--muted);font-size:.9rem}
-  @media(max-width:520px){.row{grid-template-columns:1fr}}
+  dd a{color:var(--accent2)}
+  footer{background:#17283f;color:#cfd8e6;padding:36px 0 44px;font-size:.92rem}
+  footer p{margin:0 0 6px}
+  @media(max-width:560px){.row{grid-template-columns:1fr}.btn.ghost{margin:10px 0 0}nav ul{gap:14px}}
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <h1>FMT Incorporadora</h1>
-    <p>FMT Incorporadora é o nome fantasia da New Way Participações e Investimentos Ltda.</p>
-  </div>
-</header>
+<nav><div class="wrap"><strong>FMT Incorporadora</strong>
+  <ul><li><a href="#sobre">A empresa</a></li><li><a href="#empreendimentos">Empreendimento</a></li><li><a href="#como-comprar">Como comprar</a></li><li><a href="#contato">Contato</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <h1>Lotes em Foz do Iguaçu</h1>
+  <p>A FMT Incorporadora é uma loteadora: desenvolve loteamentos e vende lotes para quem quer construir ou investir.</p>
+  <a class="btn" href="#empreendimentos">Ver o empreendimento</a><a class="btn ghost" href="#contato">Falar com a FMT</a>
+</div></header>
+
 <main>
-  <div class="wrap">
-    <h2>Dados da empresa</h2>
-    <dl>
-      <div class="row"><dt>Nome</dt><dd>FMT Incorporadora</dd></div>
-      <div class="row"><dt>Razão social</dt><dd>NEW WAY PARTICIPACOES E INVESTIMENTOS LTDA</dd></div>
-      <div class="row"><dt>CNPJ</dt><dd>61.282.643/0001-60</dd></div>
-    </dl>
-    <h2 style="margin-top:32px">Contato</h2>
-    <dl>
-      <div class="row"><dt>Telefone</dt><dd>+55 45 99131-9933</dd></div>
-    </dl>
+<section id="sobre"><div class="wrap">
+  <h2>O que a FMT faz</h2>
+  <p class="lead">A FMT Incorporadora atua no mercado de loteamentos em Foz do Iguaçu, Paraná. Nosso produto é o lote urbano, vendido de forma parcelada, com acompanhamento do pagamento por boleto bancário.</p>
+  <div class="grid">
+    <div class="card"><h3>Loteamentos</h3><p>Desenvolvemos e comercializamos lotes em loteamento aprovado, com quadra e lote identificados.</p></div>
+    <div class="card"><h3>Venda de lotes</h3><p>Atendimento do primeiro contato até o contrato, com a situação de cada lote consultada em sistema próprio.</p></div>
+    <div class="card"><h3>Acompanhamento</h3><p>Parcelas emitidas por boleto bancário e controladas em um sistema de gestão da própria empresa.</p></div>
   </div>
+</div></section>
+
+<section id="empreendimentos"><div class="wrap">
+  <h2>O empreendimento</h2>
+  <p class="lead">Loteamento com lotes numerados por quadra.</p>
+  <div class="grid" style="max-width:420px">
+    <article class="card"><span class="tag">Loteamento residencial</span>
+      <h3>Loteamento Jequitibá</h3>
+      <ul class="meta">
+        <li><b>Cidade:</b> Foz do Iguaçu, PR</li>
+        <li><b>Tipo:</b> lotes urbanos</li>
+        <li><b>Lotes:</b> 128</li>
+        <li><b>Situação:</b> Em construção</li>
+      </ul></article>
+  </div>
+</div></section>
+
+<section id="como-comprar"><div class="wrap">
+  <h2>Como comprar um lote</h2>
+  <p class="lead">O caminho, do interesse até o contrato.</p>
+  <ol class="steps">
+    <li><strong>Escolha o lote</strong>Consulte conosco os lotes disponíveis no loteamento, com quadra, número e metragem.</li>
+    <li><strong>Reserva</strong>O lote escolhido é reservado em seu nome por um prazo, enquanto a proposta é preparada.</li>
+    <li><strong>Proposta e documentos</strong>Apresentamos a proposta com o plano de pagamento e você envia a documentação para análise.</li>
+    <li><strong>Contrato</strong>Aprovada a proposta, assinamos o contrato de compra e venda do lote.</li>
+    <li><strong>Pagamento</strong>As parcelas chegam por boleto bancário, e você acompanha cada uma com a nossa equipe.</li>
+  </ol>
+</div></section>
+
+<section id="contato"><div class="wrap">
+  <h2>Contato</h2>
+  <p class="lead">Fale com a equipe da FMT.</p>
+  <dl>
+    <div class="row"><dt>Telefone / WhatsApp</dt><dd><a href="tel:+5545991319933">+55 45 99131-9933</a></dd></div>
+    <div class="row"><dt>E-mail</dt><dd><a href="mailto:gestao@fmtincorporadora.com.br">gestao@fmtincorporadora.com.br</a></dd></div>
+  </dl>
+</div></section>
 </main>
-<footer><div class="wrap">&copy; FMT Incorporadora. Todos os direitos reservados.</div></footer>
+
+<footer><div class="wrap">
+  <p><strong>FMT Incorporadora</strong> é o nome fantasia de</p>
+  <p>NEW WAY PARTICIPACOES E INVESTIMENTOS LTDA</p>
+  <p>CNPJ 61.282.643/0001-60</p>
+  <p style="margin-top:14px;opacity:.7">&copy; FMT Incorporadora. Todos os direitos reservados.</p>
+</div></footer>
 </body>
 </html>
